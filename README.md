@@ -9,12 +9,12 @@ Live at: https://gandhiyudheer.github.io
 Plain HTML and CSS. No build step, no framework.
 
 - `index.html`, single page with all sections
-- `styles.css`, styling (warm cream, serif display, auto dark mode)
-- `cv.html`, industry CV, two pages. This is the source of truth for the CV.
+- `styles.css`, styling (cool neutral, Roboto Mono display, auto dark mode)
+- `cv.html`, industry CV, two pages.
 - `cv-research.html`, research CV, three pages, with the full publication list
 - `cv.pdf`, generated from `cv.html`, kept for anyone who wants a file to download
 
-Fonts from Google Fonts: Fraunces (display), IBM Plex Sans (body), JetBrains Mono (details).
+Fonts: Roboto Mono from Google Fonts (display and details), Arial (body).
 
 ## Regenerating cv.pdf
 

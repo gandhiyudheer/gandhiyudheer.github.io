@@ -1,10 +1,10 @@
 /* ================================================================
-   Yogesh Gandhi — Personal Site
+   Yogesh Gandhi - Personal Site
    Technical aesthetic · cool neutral · Roboto Mono display
    ================================================================ */
 
 :root {
-  /* Palette — cool neutral with engineering-blue accent (matches CV link blue) */
+  /* Palette - cool neutral with engineering-blue accent (matches CV link blue) */
   --bg:          #f4f4f5;      /* cool light gray */
   --bg-raised:   #fafafa;      /* lifted surface */
   --bg-sunken:   #e8e8ea;      /* recessed surface */
@@ -13,10 +13,10 @@
   --ink-faint:   #71717a;      /* tertiary text */
   --line:        rgba(24, 24, 27, 0.12);
   --line-soft:   rgba(24, 24, 27, 0.06);
-  --accent:      #1a4d8f;      /* engineering blue — same as CV links */
+  --accent:      #1a4d8f;      /* engineering blue - same as CV links */
   --accent-deep: #133a6b;      /* hover/active */
 
-  /* Typography — Roboto Mono for display/labels, neutral sans (Arial) for body */
+  /* Typography - Roboto Mono for display/labels, neutral sans (Arial) for body */
   --font-display: 'Roboto Mono', ui-monospace, 'SF Mono', Menlo, monospace;
   --font-body:    Arial, 'Helvetica Neue', Helvetica, system-ui, -apple-system, sans-serif;
   --font-mono:    'Roboto Mono', ui-monospace, 'SF Mono', Menlo, monospace;
@@ -295,7 +295,7 @@ main {
 }
 
 /* ================================================================
-   SECTIONS — shared
+   SECTIONS - shared
    ================================================================ */
 
 .section {
@@ -837,7 +837,7 @@ main {
 }
 
 /* ================================================================
-   OFF HOURS — Interests
+   OFF HOURS - Interests
    ================================================================ */
 
 .interests-grid {
